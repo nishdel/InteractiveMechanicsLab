@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:8a8058406f1ad4cd76a578131543a8d3f848d45899d147c3bcceaca739331429",
+  "claims": [
+    {
+      "id": "claim_899a97300377425e9678023bb1ad1163",
+      "statement": "Labelled display inputs cross an explicit SI-unit boundary into a deterministic, read-only beam engine. Immutable results feed the numerical interface and separate Three.js scene sampling. React owns presentation/session state. Versioned localStorage retains the last valid lesson; corrupt or unsupported state falls back safely. Learning and FMEA content are local deterministic data.",
+      "evidence": [
+        {
+          "resource": "repo://docs/ARCHITECTURE.md",
+          "version": "repo-file-v1:sha256:28e263e1ad2fcbc965afaae087600680ca792237079e6acdf58c16cc082858e4"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.7.2",
+    "at": "2026-10-19T15:42:21.777Z"
+  }
+}

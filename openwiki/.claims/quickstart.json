@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:7e6f878eec9582bcc95af1ca9737101584122d6e31920504e4dfd835561ee307",
+  "claims": [
+    {
+      "id": "claim_d8801afc38cc413bb1fb431c2c2e8ed3",
+      "statement": "This educational preview lets you change a bicycle seatpost model, material and load, then compare calculated values with a 3D illustration. It is an analytical static-beam lesson, not a finite-element solver or certified engineering tool.",
+      "evidence": [
+        {
+          "resource": "repo://README.md",
+          "version": "repo-file-v1:sha256:c78efbc87907e97032ac206867aa32b95867ab3f9cdb15e447c25bbadc98adf1"
+        },
+        {
+          "resource": "repo://docs/ARCHITECTURE.md",
+          "version": "repo-file-v1:sha256:28e263e1ad2fcbc965afaae087600680ca792237079e6acdf58c16cc082858e4"
+        }
+      ]
+    },
+    {
+      "id": "claim_1ee3bed166074696b8542fb50837a400",
+      "statement": "Maintained repository notes route to canonical sources and the review contract requires candidate evidence, explained changes, draft fixes and human integration review without granting runtime permissions.",
+      "evidence": [
+        {
+          "resource": "repo://REPO-NOTES.md",
+          "version": "repo-file-v1:sha256:248ba0404a2ea22382062eda6a03db7ec612fbedd58a043ee9fc227eef56197b"
+        },
+        {
+          "resource": "repo://REVIEW.md",
+          "version": "repo-file-v1:sha256:3d7d5f3f34b12263fb8c4fe9314fa12da039f55bd13fb86138b4bcf7fb8fca9a"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.7.2",
+    "at": "2026-10-19T15:42:21.777Z"
+  }
+}
